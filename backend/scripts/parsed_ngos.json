@@ -1,0 +1,1017 @@
+[
+  {
+    "name": "Akanksha Foundation",
+    "description": "Education for underprivileged children",
+    "category": "Education",
+    "address": {
+      "street": "Wakdewadi",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411003"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.857,
+        18.5314
+      ]
+    },
+    "contactEmail": "contact@akanksha.org",
+    "phone": "02066051380",
+    "website": "https://www.akanksha.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 88,
+    "documentsCount": 5,
+    "profileCompleteness": 92,
+    "lastActivity": "2026-03-20T00:00:00.000Z",
+    "avgRating": 4.5,
+    "ratingCount": 120,
+    "foundedYear": 1991,
+    "teamSize": 200,
+    "beneficiariesServed": 5000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC4Q6KX"
+  },
+  {
+    "name": "Seva Sahayog Foundation",
+    "description": "Supports social initiatives",
+    "category": "Social Work",
+    "address": {
+      "street": "Navi Peth",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411030"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.851,
+        18.5156
+      ]
+    },
+    "contactEmail": "info@sevasahayog.org",
+    "phone": "02024537655",
+    "website": "https://www.sevasahayog.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 85,
+    "documentsCount": 4,
+    "profileCompleteness": 88,
+    "lastActivity": "2026-03-15T00:00:00.000Z",
+    "avgRating": 4.3,
+    "ratingCount": 95,
+    "foundedYear": 2010,
+    "teamSize": 150,
+    "beneficiariesServed": 3000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC3SOBX"
+  },
+  {
+    "name": "Deep Griha Society",
+    "description": "Community development programs",
+    "category": "Community Development",
+    "address": {
+      "street": "Tadiwala Road",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.874,
+        18.5286
+      ]
+    },
+    "contactEmail": "contact@deepgriha.org",
+    "phone": "9823043350",
+    "website": "https://www.deepgriha.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 82,
+    "documentsCount": 3,
+    "profileCompleteness": 80,
+    "lastActivity": "2026-02-10T00:00:00.000Z",
+    "avgRating": 4.1,
+    "ratingCount": 80,
+    "foundedYear": 1975,
+    "teamSize": 180,
+    "beneficiariesServed": 4000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC7QI5X"
+  },
+  {
+    "name": "Stree Adhar Kendra",
+    "description": "Women empowerment support",
+    "category": "Women Empowerment",
+    "address": {
+      "street": "Dhayari",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411041"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.821,
+        18.4575
+      ]
+    },
+    "contactEmail": "help@streeadhar.org",
+    "phone": "02024394103",
+    "website": "https://www.streeadhar.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 90,
+    "documentsCount": 6,
+    "profileCompleteness": 95,
+    "lastActivity": "2026-03-25T00:00:00.000Z",
+    "avgRating": 4.7,
+    "ratingCount": 150,
+    "foundedYear": 1984,
+    "teamSize": 220,
+    "beneficiariesServed": 6000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACF0AQX"
+  },
+  {
+    "name": "Nari Samata Manch",
+    "description": "Gender equality advocacy",
+    "category": "Women Rights",
+    "address": {
+      "street": "Sadashiv Peth",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411030"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.849,
+        18.5111
+      ]
+    },
+    "contactEmail": "info@nsm.org",
+    "phone": "02024473116",
+    "website": "https://www.nsm.org",
+    "verificationStatus": "pending",
+    "isFlagged": false,
+    "trustScore": 65,
+    "documentsCount": 2,
+    "profileCompleteness": 70,
+    "lastActivity": "2025-11-10T00:00:00.000Z",
+    "avgRating": 3.8,
+    "ratingCount": 40,
+    "foundedYear": 1990,
+    "teamSize": 90,
+    "beneficiariesServed": 2000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC3AIXX"
+  },
+  {
+    "name": "Bal Kalyan Sanstha",
+    "description": "Child welfare and education",
+    "category": "Child Welfare",
+    "address": {
+      "street": "Ganeshkhind",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411007"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.814,
+        18.553
+      ]
+    },
+    "contactEmail": "contact@balkalyan.org",
+    "phone": "02025655953",
+    "website": "https://www.balkalyan.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 84,
+    "documentsCount": 4,
+    "profileCompleteness": 85,
+    "lastActivity": "2026-03-05T00:00:00.000Z",
+    "avgRating": 4.2,
+    "ratingCount": 75,
+    "foundedYear": 1982,
+    "teamSize": 140,
+    "beneficiariesServed": 3500,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACHEGFX"
+  },
+  {
+    "name": "Sparsh Balgram",
+    "description": "Child care and support",
+    "category": "Child Care",
+    "address": {
+      "street": "Bopodi",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411020"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8405,
+        18.5635
+      ]
+    },
+    "contactEmail": "info@sparsh.org",
+    "phone": "02025823700",
+    "website": "https://www.sparsh.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 83,
+    "documentsCount": 3,
+    "profileCompleteness": 82,
+    "lastActivity": "2026-03-01T00:00:00.000Z",
+    "avgRating": 4.1,
+    "ratingCount": 60,
+    "foundedYear": 2001,
+    "teamSize": 110,
+    "beneficiariesServed": 2000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACN4IDX"
+  },
+  {
+    "name": "Navkshitij",
+    "description": "Support for disabled individuals",
+    "category": "Disability Support",
+    "address": {
+      "street": "Hinjewadi",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411057"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.738,
+        18.591
+      ]
+    },
+    "contactEmail": "info@navkshitij.org",
+    "phone": "02066491641",
+    "website": "https://www.navkshitij.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 83,
+    "documentsCount": 3,
+    "profileCompleteness": 82,
+    "lastActivity": "2026-03-01T00:00:00.000Z",
+    "avgRating": 4.1,
+    "ratingCount": 60,
+    "foundedYear": 2003,
+    "teamSize": 110,
+    "beneficiariesServed": 2000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACU3LDX"
+  },
+  {
+    "name": "Teach For India Pune",
+    "description": "Educational equality NGO",
+    "category": "Education",
+    "address": {
+      "street": "Lohegaon",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411047"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.93,
+        18.58
+      ]
+    },
+    "contactEmail": "info@teachforindia.org",
+    "phone": "02064000252",
+    "website": "https://www.teachforindia.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 91,
+    "documentsCount": 6,
+    "profileCompleteness": 96,
+    "lastActivity": "2026-03-28T00:00:00.000Z",
+    "avgRating": 4.8,
+    "ratingCount": 200,
+    "foundedYear": 2009,
+    "teamSize": 300,
+    "beneficiariesServed": 8000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACL4CIX"
+  },
+  {
+    "name": "Mamta Foundation",
+    "description": "Healthcare and maternal support",
+    "category": "Health",
+    "address": {
+      "street": "Kondhwa",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411048"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.9,
+        18.465
+      ]
+    },
+    "contactEmail": "info@mamta.org",
+    "phone": "9850114797",
+    "website": "https://www.mamta.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 80,
+    "documentsCount": 3,
+    "profileCompleteness": 78,
+    "lastActivity": "2026-02-20T00:00:00.000Z",
+    "avgRating": 4,
+    "ratingCount": 70,
+    "foundedYear": 2005,
+    "teamSize": 100,
+    "beneficiariesServed": 2500,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACD9E3X"
+  },
+  {
+    "name": "Blue Cross Society Pune",
+    "description": "Animal welfare and rescue",
+    "category": "Animal Welfare",
+    "address": {
+      "street": "Koregaon Park",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.894,
+        18.5362
+      ]
+    },
+    "contactEmail": "info@bluecross.org",
+    "phone": "0206138781",
+    "website": "https://www.bluecross.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 87,
+    "documentsCount": 4,
+    "profileCompleteness": 88,
+    "lastActivity": "2026-03-12T00:00:00.000Z",
+    "avgRating": 4.4,
+    "ratingCount": 110,
+    "foundedYear": 2000,
+    "teamSize": 130,
+    "beneficiariesServed": 2500,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC5T67X"
+  },
+  {
+    "name": "Parisar NGO",
+    "description": "Environmental conservation",
+    "category": "Environment",
+    "address": {
+      "street": "Aundh",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411007"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.807,
+        18.56
+      ]
+    },
+    "contactEmail": "contact@parisar.org",
+    "phone": "02025453065",
+    "website": "https://www.parisar.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 86,
+    "documentsCount": 3,
+    "profileCompleteness": 87,
+    "lastActivity": "2026-03-08T00:00:00.000Z",
+    "avgRating": 4.3,
+    "ratingCount": 90,
+    "foundedYear": 1987,
+    "teamSize": 120,
+    "beneficiariesServed": 3000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACPH8IX"
+  },
+  {
+    "name": "Kalpavriksh NGO",
+    "description": "Environmental awareness",
+    "category": "Environment",
+    "address": {
+      "street": "Pashan",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411021"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8,
+        18.538
+      ]
+    },
+    "contactEmail": "info@kalpavriksh.org",
+    "phone": "02025454754",
+    "website": "https://www.kalpavriksh.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 85,
+    "documentsCount": 4,
+    "profileCompleteness": 89,
+    "lastActivity": "2026-03-10T00:00:00.000Z",
+    "avgRating": 4.4,
+    "ratingCount": 95,
+    "foundedYear": 1979,
+    "teamSize": 150,
+    "beneficiariesServed": 3200,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACNV79X"
+  },
+  {
+    "name": "Door Step School",
+    "description": "Education for slum children",
+    "category": "Education",
+    "address": {
+      "street": "Karve Nagar",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411052"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8,
+        18.49
+      ]
+    },
+    "contactEmail": "info@doorstepschool.org",
+    "phone": "02025658050",
+    "website": "https://www.doorstepschool.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 88,
+    "documentsCount": 5,
+    "profileCompleteness": 90,
+    "lastActivity": "2026-03-18T00:00:00.000Z",
+    "avgRating": 4.6,
+    "ratingCount": 130,
+    "foundedYear": 1989,
+    "teamSize": 180,
+    "beneficiariesServed": 4500,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACIYYOX"
+  },
+  {
+    "name": "Prayas Health Group",
+    "description": "Healthcare services",
+    "category": "Healthcare",
+    "address": {
+      "street": "Camp",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.88,
+        18.52
+      ]
+    },
+    "contactEmail": "info@prayas.org",
+    "phone": "02026120900",
+    "website": "https://www.prayas.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 84,
+    "documentsCount": 3,
+    "profileCompleteness": 85,
+    "lastActivity": "2026-03-07T00:00:00.000Z",
+    "avgRating": 4.2,
+    "ratingCount": 85,
+    "foundedYear": 1998,
+    "teamSize": 120,
+    "beneficiariesServed": 3000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACSYMLX"
+  },
+  {
+    "name": "Jeevan Jyot Trust",
+    "description": "Disability support services",
+    "category": "Disability Support",
+    "address": {
+      "street": "Kondhwa",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411048"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.9,
+        18.47
+      ]
+    },
+    "contactEmail": "info@jeevanjyot.org",
+    "phone": "02026999500",
+    "website": "https://www.jeevanjyot.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 82,
+    "documentsCount": 3,
+    "profileCompleteness": 83,
+    "lastActivity": "2026-03-02T00:00:00.000Z",
+    "avgRating": 4.1,
+    "ratingCount": 75,
+    "foundedYear": 1980,
+    "teamSize": 140,
+    "beneficiariesServed": 2800,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACRXDNX"
+  },
+  {
+    "name": "Sanjivani NGO",
+    "description": "Healthcare and awareness",
+    "category": "Healthcare",
+    "address": {
+      "street": "Pimpri",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411018"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8,
+        18.63
+      ]
+    },
+    "contactEmail": "info@sanjivani.org",
+    "phone": "02027270000",
+    "website": "https://www.sanjivani.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 83,
+    "documentsCount": 4,
+    "profileCompleteness": 86,
+    "lastActivity": "2026-03-11T00:00:00.000Z",
+    "avgRating": 4.2,
+    "ratingCount": 90,
+    "foundedYear": 2002,
+    "teamSize": 150,
+    "beneficiariesServed": 3500,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC6J03X"
+  },
+  {
+    "name": "Sankalp Foundation",
+    "description": "Social work initiatives",
+    "category": "Social Work",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@sankalp.org",
+    "phone": "9822000000",
+    "website": "https://www.sankalp.org",
+    "verificationStatus": "pending",
+    "isFlagged": false,
+    "trustScore": 62,
+    "documentsCount": 2,
+    "profileCompleteness": 65,
+    "lastActivity": "2025-12-01T00:00:00.000Z",
+    "avgRating": 3.7,
+    "ratingCount": 50,
+    "foundedYear": 2015,
+    "teamSize": 80,
+    "beneficiariesServed": 2000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACX7YMX"
+  },
+  {
+    "name": "Smile Foundation Pune",
+    "description": "Education and child support",
+    "category": "Education",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@smilefoundation.org",
+    "phone": "01143123700",
+    "website": "https://www.smilefoundation.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 90,
+    "documentsCount": 5,
+    "profileCompleteness": 94,
+    "lastActivity": "2026-03-20T00:00:00.000Z",
+    "avgRating": 4.7,
+    "ratingCount": 180,
+    "foundedYear": 2002,
+    "teamSize": 250,
+    "beneficiariesServed": 7000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACFQBLX"
+  },
+  {
+    "name": "CRY Pune",
+    "description": "Child rights NGO",
+    "category": "Child Welfare",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@cry.org",
+    "phone": "02223063647",
+    "website": "https://www.cry.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 91,
+    "documentsCount": 6,
+    "profileCompleteness": 95,
+    "lastActivity": "2026-03-22T00:00:00.000Z",
+    "avgRating": 4.8,
+    "ratingCount": 210,
+    "foundedYear": 1979,
+    "teamSize": 300,
+    "beneficiariesServed": 9000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC4ER5X"
+  },
+  {
+    "name": "Make A Difference Pune",
+    "description": "Youth volunteering NGO",
+    "category": "Youth Development",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@mad.org",
+    "phone": "08041145145",
+    "website": "https://www.mad.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 89,
+    "documentsCount": 5,
+    "profileCompleteness": 92,
+    "lastActivity": "2026-03-19T00:00:00.000Z",
+    "avgRating": 4.6,
+    "ratingCount": 160,
+    "foundedYear": 2006,
+    "teamSize": 220,
+    "beneficiariesServed": 6000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC9KLMX"
+  },
+  {
+    "name": "Robin Hood Army Pune",
+    "description": "Food distribution NGO",
+    "category": "Food Relief",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@rha.org",
+    "phone": "NA",
+    "website": "https://www.robinhoodarmy.org",
+    "verificationStatus": "pending",
+    "isFlagged": false,
+    "trustScore": 70,
+    "documentsCount": 2,
+    "profileCompleteness": 75,
+    "lastActivity": "2026-02-15T00:00:00.000Z",
+    "avgRating": 4.2,
+    "ratingCount": 100,
+    "foundedYear": 2014,
+    "teamSize": 300,
+    "beneficiariesServed": 10000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC9GZOX"
+  },
+  {
+    "name": "Feeding India Pune",
+    "description": "Hunger relief NGO",
+    "category": "Food Relief",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@feedingindia.org",
+    "phone": "NA",
+    "website": "https://www.feedingindia.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 88,
+    "documentsCount": 4,
+    "profileCompleteness": 90,
+    "lastActivity": "2026-03-18T00:00:00.000Z",
+    "avgRating": 4.5,
+    "ratingCount": 140,
+    "foundedYear": 2014,
+    "teamSize": 250,
+    "beneficiariesServed": 8000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC657GX"
+  },
+  {
+    "name": "Care India Pune",
+    "description": "Healthcare NGO",
+    "category": "Healthcare",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@care.org",
+    "phone": "01169253333",
+    "website": "https://www.careindia.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 89,
+    "documentsCount": 5,
+    "profileCompleteness": 91,
+    "lastActivity": "2026-03-21T00:00:00.000Z",
+    "avgRating": 4.6,
+    "ratingCount": 150,
+    "foundedYear": 1995,
+    "teamSize": 260,
+    "beneficiariesServed": 9000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACV97CX"
+  },
+  {
+    "name": "Action Aid Pune",
+    "description": "Social justice NGO",
+    "category": "Social Work",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@actionaid.org",
+    "phone": "01140640500",
+    "website": "https://www.actionaid.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 87,
+    "documentsCount": 4,
+    "profileCompleteness": 89,
+    "lastActivity": "2026-03-17T00:00:00.000Z",
+    "avgRating": 4.4,
+    "ratingCount": 130,
+    "foundedYear": 1972,
+    "teamSize": 240,
+    "beneficiariesServed": 8500,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC2X6FX"
+  },
+  {
+    "name": "Oxfam India Pune",
+    "description": "Poverty alleviation NGO",
+    "category": "Social Work",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@oxfam.org",
+    "phone": "01146538000",
+    "website": "https://www.oxfam.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 90,
+    "documentsCount": 6,
+    "profileCompleteness": 94,
+    "lastActivity": "2026-03-23T00:00:00.000Z",
+    "avgRating": 4.7,
+    "ratingCount": 190,
+    "foundedYear": 1951,
+    "teamSize": 300,
+    "beneficiariesServed": 10000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC47JRX"
+  },
+  {
+    "name": "Save The Children Pune",
+    "description": "Child welfare NGO",
+    "category": "Child Welfare",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@savethechildren.org",
+    "phone": "01147024700",
+    "website": "https://www.savethechildren.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 92,
+    "documentsCount": 6,
+    "profileCompleteness": 96,
+    "lastActivity": "2026-03-25T00:00:00.000Z",
+    "avgRating": 4.8,
+    "ratingCount": 220,
+    "foundedYear": 1919,
+    "teamSize": 400,
+    "beneficiariesServed": 12000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACUJLTX"
+  },
+  {
+    "name": "SOS Children Village Pune",
+    "description": "Child care NGO",
+    "category": "Child Care",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@sos.org",
+    "phone": "02027120000",
+    "website": "https://www.sos.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 91,
+    "documentsCount": 6,
+    "profileCompleteness": 95,
+    "lastActivity": "2026-03-26T00:00:00.000Z",
+    "avgRating": 4.7,
+    "ratingCount": 200,
+    "foundedYear": 1949,
+    "teamSize": 350,
+    "beneficiariesServed": 11000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAACVCDFX"
+  },
+  {
+    "name": "Pratham Education Pune",
+    "description": "Education NGO",
+    "category": "Education",
+    "address": {
+      "street": "Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411001"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8567,
+        18.5204
+      ]
+    },
+    "contactEmail": "info@pratham.org",
+    "phone": "02225056789",
+    "website": "https://www.pratham.org",
+    "verificationStatus": "verified",
+    "isFlagged": false,
+    "trustScore": 90,
+    "documentsCount": 5,
+    "profileCompleteness": 93,
+    "lastActivity": "2026-03-24T00:00:00.000Z",
+    "avgRating": 4.6,
+    "ratingCount": 180,
+    "foundedYear": 1995,
+    "teamSize": 300,
+    "beneficiariesServed": 10000,
+    "ratings": [],
+    "documents": [],
+    "pan": "AAAC3PK8X"
+  }
+]

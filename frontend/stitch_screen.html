@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed": "#c4e7ff",
+                      "on-primary": "#003732",
+                      "surface-bright": "#31394d",
+                      "inverse-on-surface": "#283044",
+                      "primary-fixed-dim": "#6bd8cb",
+                      "surface-container-low": "#131b2e",
+                      "on-surface": "#dae2fd",
+                      "inverse-primary": "#006a61",
+                      "on-primary-container": "#00302b",
+                      "tertiary-fixed-dim": "#ffb2b7",
+                      "background": "#0b1326",
+                      "outline": "#879391",
+                      "surface-container-highest": "#2d3449",
+                      "surface-container": "#171f33",
+                      "error": "#ffb4ab",
+                      "on-secondary-container": "#00374d",
+                      "tertiary-container": "#ff516a",
+                      "on-tertiary-fixed": "#40000d",
+                      "on-error": "#690005",
+                      "on-tertiary": "#67001b",
+                      "tertiary-fixed": "#ffdadb",
+                      "on-error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#7bd0ff",
+                      "secondary": "#7bd0ff",
+                      "primary": "#6bd8cb",
+                      "surface-container-high": "#222a3d",
+                      "surface-tint": "#6bd8cb",
+                      "surface-container-lowest": "#060e20",
+                      "on-secondary-fixed-variant": "#004c69",
+                      "on-surface-variant": "#bcc9c6",
+                      "inverse-surface": "#dae2fd",
+                      "on-primary-fixed-variant": "#005049",
+                      "on-tertiary-fixed-variant": "#92002a",
+                      "primary-container": "#29a195",
+                      "surface": "#0b1326",
+                      "error-container": "#93000a",
+                      "on-secondary": "#00354a",
+                      "tertiary": "#ffb2b7",
+                      "on-tertiary-container": "#5b0017",
+                      "surface-dim": "#0b1326",
+                      "outline-variant": "#3d4947",
+                      "secondary-container": "#00a6e0",
+                      "on-primary-fixed": "#00201d",
+                      "on-background": "#dae2fd",
+                      "surface-variant": "#2d3449",
+                      "primary-fixed": "#89f5e7",
+                      "on-secondary-fixed": "#001e2c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Inter"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .trust-ring {
+            transform: rotate(-90deg);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary/30 selection:text-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0b1326]/80 backdrop-blur-md bg-gradient-to-b from-[#0b1326] to-transparent">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black text-[#6bd8cb] tracking-tighter font-['Inter']">VeriTrust NGO</div>
+<div class="hidden md:flex items-center gap-8 font-['Inter'] font-medium tracking-tight">
+<a class="text-[#6bd8cb] border-b-2 border-[#6bd8cb] pb-1 active:scale-95 duration-200" href="#">Home</a>
+<a class="text-[#bcc9c6] hover:text-white transition-colors active:scale-95 duration-200" href="#">Explore</a>
+<a class="text-[#bcc9c6] hover:text-white transition-colors active:scale-95 duration-200" href="#">Map</a>
+<a class="text-[#bcc9c6] hover:text-white transition-colors active:scale-95 duration-200" href="#">About</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-5 py-2 text-[#bcc9c6] font-medium hover:text-white transition-all active:scale-95">Login</button>
+<button class="px-6 py-2.5 bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold rounded-lg hover:shadow-[0_0_20px_rgba(107,216,203,0.3)] transition-all active:scale-95">Register</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative px-8 py-20 lg:py-32 overflow-hidden">
+<div class="max-w-screen-xl mx-auto relative z-10">
+<div class="flex flex-col items-center text-center max-w-4xl mx-auto space-y-8">
+<h1 class="text-5xl lg:text-7xl font-extrabold tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary-fixed-dim to-secondary leading-tight">
+                        Discover &amp; Trust NGOs Near You
+                    </h1>
+<p class="text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+                        The ultimate verification platform ensuring transparency and impact for Every donation you make. Browse verified non-profits with atmospheric clarity.
+                    </p>
+<!-- Search Bar Bento-style -->
+<div class="w-full max-w-3xl mt-8 p-2 bg-surface-container-high rounded-2xl shadow-2xl flex flex-col md:flex-row gap-2 items-center outline outline-1 outline-outline-variant/15">
+<div class="flex flex-1 items-center gap-3 px-4 w-full">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<input class="bg-transparent border-none focus:ring-0 text-on-surface placeholder:text-on-surface-variant/50 w-full font-medium" placeholder="Enter your location..." type="text"/>
+</div>
+<div class="h-8 w-px bg-outline-variant/30 hidden md:block"></div>
+<div class="flex flex-1 items-center gap-3 px-4 w-full">
+<span class="material-symbols-outlined text-primary">category</span>
+<select class="bg-transparent border-none focus:ring-0 text-on-surface w-full font-medium appearance-none">
+<option>All Categories</option>
+<option>Education</option>
+<option>Health</option>
+<option>Environment</option>
+</select>
+</div>
+<button class="w-full md:w-auto px-10 py-4 bg-primary text-on-primary font-black rounded-xl hover:bg-primary-fixed-dim transition-all active:scale-95">
+                            SEARCH
+                        </button>
+</div>
+</div>
+</div>
+<!-- Background Decoration -->
+<div class="absolute top-0 right-0 -z-0 w-[500px] h-[500px] bg-primary/10 blur-[120px] rounded-full translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 left-0 -z-0 w-[400px] h-[400px] bg-secondary/5 blur-[100px] rounded-full -translate-x-1/2 translate-y-1/2"></div>
+</section>
+<!-- Stats Bar -->
+<section class="px-8 py-12 bg-surface-container-low">
+<div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+<div class="space-y-1">
+<div class="text-4xl font-black text-on-surface tracking-tighter">2,400+</div>
+<div class="text-primary font-semibold text-sm uppercase tracking-widest">NGOs Verified</div>
+</div>
+<div class="space-y-1">
+<div class="text-4xl font-black text-on-surface tracking-tighter">50K+</div>
+<div class="text-primary font-semibold text-sm uppercase tracking-widest">Donations</div>
+</div>
+<div class="space-y-1">
+<div class="text-4xl font-black text-on-surface tracking-tighter">98%</div>
+<div class="text-primary font-semibold text-sm uppercase tracking-widest">Trust Rate</div>
+</div>
+</div>
+</section>
+<!-- Category Filter -->
+<section class="px-8 py-10">
+<div class="max-w-screen-xl mx-auto flex flex-wrap justify-center gap-3">
+<button class="px-6 py-2.5 rounded-full bg-primary-container text-on-primary-container font-bold shadow-lg shadow-primary/10 transition-all">All NGOs</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-primary-container/20 hover:text-primary transition-all">Education</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-primary-container/20 hover:text-primary transition-all">Health</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-primary-container/20 hover:text-primary transition-all">Environment</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-primary-container/20 hover:text-primary transition-all">Women</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-primary-container/20 hover:text-primary transition-all">Children</button>
+</div>
+</section>
+<!-- Featured NGOs -->
+<section class="px-8 py-20">
+<div class="max-w-screen-xl mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div class="space-y-2">
+<h2 class="text-4xl font-black tracking-tighter">Featured NGOs</h2>
+<p class="text-on-surface-variant">Top verified organizations making a global impact.</p>
+</div>
+<button class="flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all">
+                        VIEW ALL <span class="material-symbols-outlined">trending_flat</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- NGO Card 1 -->
+<div class="group relative bg-surface-variant/40 backdrop-blur-xl rounded-[2rem] p-8 outline outline-1 outline-outline-variant/15 hover:outline-primary/40 transition-all duration-500 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative flex justify-between items-start mb-6">
+<div class="w-16 h-16 bg-surface-container-highest rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">eco</span>
+</div>
+<!-- Trust Score Ring -->
+<div class="relative w-16 h-16">
+<svg class="trust-ring w-full h-full" viewbox="0 0 100 100">
+<circle class="text-surface-container-highest" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="25.12" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center text-xs font-black">92%</div>
+</div>
+</div>
+<div class="mb-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-[10px] font-black uppercase tracking-wider text-primary">Environment</span>
+<div class="flex items-center gap-1 bg-primary/20 px-2 py-0.5 rounded-md">
+<span class="material-symbols-outlined text-primary text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-[10px] font-bold text-primary">VERIFIED</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold tracking-tight text-on-surface">GreenHorizon Trust</h3>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Dedicated to reforestation and sustainable agriculture practices across suburban communities.</p>
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold">4.9</span>
+<span class="text-on-surface-variant text-xs ml-1">(1.2k)</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-xs font-medium">Portland, OR</span>
+</div>
+</div>
+<button class="w-full py-4 bg-surface-container-high rounded-xl font-black tracking-widest text-sm hover:bg-primary hover:text-on-primary transition-all">LEARN MORE</button>
+</div>
+<!-- NGO Card 2 -->
+<div class="group relative bg-surface-variant/40 backdrop-blur-xl rounded-[2rem] p-8 outline outline-1 outline-outline-variant/15 hover:outline-primary/40 transition-all duration-500 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative flex justify-between items-start mb-6">
+<div class="w-16 h-16 bg-surface-container-highest rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">school</span>
+</div>
+<div class="relative w-16 h-16">
+<svg class="trust-ring w-full h-full" viewbox="0 0 100 100">
+<circle class="text-surface-container-highest" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="12.56" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center text-xs font-black">95%</div>
+</div>
+</div>
+<div class="mb-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-[10px] font-black uppercase tracking-wider text-primary">Education</span>
+<div class="flex items-center gap-1 bg-primary/20 px-2 py-0.5 rounded-md">
+<span class="material-symbols-outlined text-primary text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-[10px] font-bold text-primary">VERIFIED</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold tracking-tight text-on-surface">Bright Path Academy</h3>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Providing high-quality STEAM education resources to underprivileged youth in urban centers.</p>
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold">4.8</span>
+<span class="text-on-surface-variant text-xs ml-1">(850)</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-xs font-medium">Chicago, IL</span>
+</div>
+</div>
+<button class="w-full py-4 bg-surface-container-high rounded-xl font-black tracking-widest text-sm hover:bg-primary hover:text-on-primary transition-all">LEARN MORE</button>
+</div>
+<!-- NGO Card 3 -->
+<div class="group relative bg-surface-variant/40 backdrop-blur-xl rounded-[2rem] p-8 outline outline-1 outline-outline-variant/15 hover:outline-primary/40 transition-all duration-500 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative flex justify-between items-start mb-6">
+<div class="w-16 h-16 bg-surface-container-highest rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">medical_services</span>
+</div>
+<div class="relative w-16 h-16">
+<svg class="trust-ring w-full h-full" viewbox="0 0 100 100">
+<circle class="text-surface-container-highest" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="50.24" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center text-xs font-black">88%</div>
+</div>
+</div>
+<div class="mb-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-[10px] font-black uppercase tracking-wider text-primary">Health</span>
+<div class="flex items-center gap-1 bg-primary/20 px-2 py-0.5 rounded-md">
+<span class="material-symbols-outlined text-primary text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-[10px] font-bold text-primary">VERIFIED</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold tracking-tight text-on-surface">VitalCare Global</h3>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Scaling mobile clinic reach for rural communities with limited access to basic healthcare services.</p>
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold">4.7</span>
+<span class="text-on-surface-variant text-xs ml-1">(2.1k)</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-xs font-medium">Austin, TX</span>
+</div>
+</div>
+<button class="w-full py-4 bg-surface-container-high rounded-xl font-black tracking-widest text-sm hover:bg-primary hover:text-on-primary transition-all">LEARN MORE</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-8 py-20 bg-surface-container-lowest">
+<div class="max-w-screen-xl mx-auto rounded-[3rem] bg-gradient-to-r from-primary/10 to-secondary/10 p-12 lg:p-24 text-center border border-primary/10">
+<h2 class="text-4xl lg:text-5xl font-black tracking-tighter mb-6">Ready to make a verified impact?</h2>
+<p class="text-xl text-on-surface-variant mb-10 max-w-2xl mx-auto">Join thousands of donors who trust our verification engine to ensure their contributions reach those in need.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="px-10 py-5 bg-primary text-on-primary font-black rounded-2xl hover:shadow-[0_0_30px_rgba(107,216,203,0.3)] transition-all active:scale-95">REGISTER NGO</button>
+<button class="px-10 py-5 bg-surface-container-highest text-on-surface font-black rounded-2xl hover:bg-surface-container-high transition-all active:scale-95">START DONATING</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-[#bcc9c6]/15 bg-[#0b1326] font-['Inter']">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-12 gap-6 max-w-screen-2xl mx-auto">
+<div class="flex flex-col gap-2">
+<div class="text-lg font-bold text-[#6bd8cb]">VeriTrust NGO</div>
+<p class="text-sm text-[#bcc9c6]">© 2024 VeriTrust. Building atmospheric trust in the NGO sector.</p>
+</div>
+<div class="flex flex-wrap gap-8">
+<a class="text-sm text-[#bcc9c6] hover:text-[#6bd8cb] transition-all hover:underline decoration-[#6bd8cb]" href="#">Privacy Policy</a>
+<a class="text-sm text-[#bcc9c6] hover:text-[#6bd8cb] transition-all hover:underline decoration-[#6bd8cb]" href="#">Verification Process</a>
+<a class="text-sm text-[#bcc9c6] hover:text-[#6bd8cb] transition-all hover:underline decoration-[#6bd8cb]" href="#">Contact Us</a>
+<a class="text-sm text-[#bcc9c6] hover:text-[#6bd8cb] transition-all hover:underline decoration-[#6bd8cb]" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>
